@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "967426442940",
+    "project_id": "tracker-flutter-d83a9",
+    "storage_bucket": "tracker-flutter-d83a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967426442940:android:c30dcad74058496a8cb2b9",
+        "android_client_info": {
+          "package_name": "com.example.tracker_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9_8RQHLx4LsY8Fh2q3C4YBpCXfiqR_aU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
